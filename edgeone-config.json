@@ -1,0 +1,29 @@
+{
+  "name": "weather-mcp-server",
+  "description": "Weather MCP Server for Cherry Studio",
+  "runtime": "nodejs18",
+  "framework": "nextjs",
+  "build": {
+    "command": "npm run build",
+    "output": ".next"
+  },
+  "headers": {
+    "/*": {
+      "Access-Control-Allow-Origin": "*",
+      "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
+      "Access-Control-Allow-Headers": "X-CSRF-Token, X-Requested-With, Accept, Accept-Version, Content-Length, Content-MD5, Content-Type, Date, X-Api-Version, Authorization"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
+  ],
+  "redirects": [],
+  "environment": {
+    "NODE_ENV": "production",
+    "NEXTAUTH_URL": "https://your-domain.edgeone.cc",
+    "NEXTAUTH_SECRET": "your-secret-key-here"
+  }
+}

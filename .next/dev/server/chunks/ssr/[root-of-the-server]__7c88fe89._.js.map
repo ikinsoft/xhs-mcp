@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 20, "column": 0}, "map": {"version":3,"sources":["file:///E:/SourceCode/xhs-mcp/app/page.tsx"],"sourcesContent":["import StatusPage from './components/StatusPage'\r\nimport type { Metadata } from 'next'\r\n\r\nexport const metadata: Metadata = {\r\n  title: 'Weather MCP Server Status',\r\n  description: 'Check the status of your Weather MCP Server',\r\n}\r\n\r\nexport default function Home() {\r\n  return <StatusPage />\r\n}"],"names":[],"mappings":";;;;;;;AAAA;;;AAGO,MAAM,WAAqB;IAChC,OAAO;IACP,aAAa;AACf;AAEe,SAAS;IACtB,qBAAO,8OAAC,2IAAU;;;;;AACpB"}}]
+}
